@@ -1,0 +1,107 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# SQLite / Local databases
+*.sqlite3
+*.db
+*.sqlite
+
+# Logs and debug output
+*.log
+*.out
+*.err
+debug.log
+
+# -------------------------
+# IDEs / Editors
+# -------------------------
+
+# JetBrains IDEs (PyCharm, IntelliJ, etc.)
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+.history/
+.code-workspace
+
+# -------------------------
+# Operating System files
+# -------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# -------------------------
+# Others
+# -------------------------
+
+# Environment variables / secrets
+.env
+*.env
+.env.*
+
+# Backup files
+*.bak
+*.swp
+*.tmp
+*.orig
+
+# Compiled C extensions
+*.so
+
+# Temporary folders
+tmp/
+temp/
+__temp__/
+
+# Local config
+config.json
+settings.json
